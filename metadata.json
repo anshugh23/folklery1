@@ -1,0 +1,8 @@
+{
+  "name": "Remix folklery",
+  "description": "White and gold luxury Indian jewelry boutique featuring Gold, Silver, Platinum, Diamond, and Folk collections across Rings, Chains, Bracelets, and Earrings \u0026 Nose Rings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
